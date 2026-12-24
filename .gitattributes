@@ -1,0 +1,3 @@
+* text=auto eol=lf
+contracts/vow.py text eol=lf
+*.sh text eol=lf

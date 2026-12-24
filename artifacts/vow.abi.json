@@ -1,0 +1,222 @@
+{
+  "ctor": {
+    "params": [],
+    "kwparams": {}
+  },
+  "methods": {
+    "activate": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "amend": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ],
+        [
+          "number",
+          "int"
+        ],
+        [
+          "new_text",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "cancel_vow": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "challenge": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ],
+        [
+          "number",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "check_promise": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ],
+        [
+          "number",
+          "int"
+        ],
+        [
+          "at",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "create_vow": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ],
+        [
+          "title",
+          "string"
+        ],
+        [
+          "url",
+          "string"
+        ],
+        [
+          "promises",
+          "string"
+        ],
+        [
+          "bond_per_promise_wei",
+          "int"
+        ],
+        [
+          "challenge_stake_wei",
+          "int"
+        ],
+        [
+          "cure_seconds",
+          "int"
+        ],
+        [
+          "notice_seconds",
+          "int"
+        ],
+        [
+          "term_seconds",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "string",
+      "payable": false
+    },
+    "deposit": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "int",
+      "payable": true
+    },
+    "get_accounting": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_available_credit": {
+      "params": [
+        [
+          "owner",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "int"
+    },
+    "get_info": {
+      "params": [],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "get_vow": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "list_vows": {
+      "params": [
+        [
+          "offset",
+          "int"
+        ],
+        [
+          "limit",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": true,
+      "ret": "dict"
+    },
+    "reclaim": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "settle": {
+      "params": [
+        [
+          "vow_id",
+          "string"
+        ],
+        [
+          "number",
+          "int"
+        ]
+      ],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    },
+    "withdraw": {
+      "params": [],
+      "kwparams": {},
+      "readonly": false,
+      "ret": "null",
+      "payable": false
+    }
+  }
+}
